@@ -52,7 +52,7 @@ while ($r = mysqli_fetch_assoc($q)) {
 </nav>
 
 <div class="container mt-4">
-    <h3>Sistem Peminjaman Alat Laboratorium</h3>
+    <h3>Sistem Peminjman Alat Laboratorium</h3>
     <p class="text-muted">Laboratorium Teknik Komputer</p>
 
     <div class="row">
@@ -90,7 +90,7 @@ while ($r = mysqli_fetch_assoc($q)) {
     </div>
 </div>
 
-<footer class="text-center text-muted mt-5 mb-3">&copy; 2023 Lab Teknik Komputer - Politeknik Negeri Medan</footer>
+<footer class="text-center text-muted mt-5 mb-3">&copy; 2026 Lab Teknik Komputer - Politeknik Negeri Medan</footer>
 
 <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
