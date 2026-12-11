@@ -35,6 +35,7 @@ while ($r = mysqli_fetch_assoc($q)) {
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+// Bagian Navbar
 <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
     <a class="navbar-brand" href="index.php">SiPinjam</a>
     <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu">
