@@ -48,6 +48,7 @@ while ($r = mysqli_fetch_assoc($q)) {
             <li class="nav-item"><a class="nav-link" href="pinjam.php">Peminjaman</a></li>
             <li class="nav-item"><a class="nav-link" href="kembali.php">Pengembalian</a></li>
             <li class="nav-item"><a class="nav-link" href="laporan.php">Laporan</a></li>
+            <li class="nav-item"><a class="nav-link" href="laporan.php">Stock Alat</a></li>
         </ul>
     </div>
 </nav>
